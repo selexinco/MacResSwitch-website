@@ -12,7 +12,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 APP_DIR="${1:-../MacResSwitch}"
-SOURCE="${APP_DIR}/fastlane/screenshots/en-US"
+SOURCE="${APP_DIR}/fastlane/screenshots/en-AU"
 
 if [ ! -d "${SOURCE}" ]; then
     echo "Can't find ${SOURCE}. Pass the app project's folder as the first argument." >&2
