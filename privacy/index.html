@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · ResSwitch</title>
+  <meta name="description" content="ResSwitch does not collect, store, share or sell any personal data.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="../"><img src="../assets/favicon.png" alt="">ResSwitch</a>
+        <div class="links">
+          <a href="../support/">Support</a>
+          <a href="../privacy/">Privacy</a>
+        </div>
+      </nav>
+      <h1>Privacy Policy</h1>
+      <p>ResSwitch for Mac</p>
+    </div>
+  </header>
+
+  <main class="container prose">
+    <p class="updated"><em>Last updated: 31 December 2026</em></p>
+
+    <p><strong>ResSwitch does not collect, store, share or sell any personal data.</strong></p>
+
+    <ul>
+      <li><strong>No data collection.</strong> The app has no analytics, tracking, advertising or crash-reporting services.</li>
+      <li><strong>No network access.</strong> The app never connects to the internet.</li>
+      <li><strong>Settings stay on your Mac.</strong> Your choices, such as which resolutions appear in the menu, are saved locally on your Mac by macOS and never leave it. Deleting the app removes them.</li>
+      <li><strong>No account.</strong> The app has no sign-in and asks for no personal information.</li>
+    </ul>
+
+    <p>If this policy ever changes, the updated version will be published at this address.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <span data-email-user="resswitch" data-email-domain="selexin.co">resswitch [at] selexin.co</span></p>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Selexin Pty Ltd</span>
+      <nav>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    // Builds the email link in the browser, so the address never appears whole in the
+    // page's HTML, where spam bots look for it. Without JavaScript, the readable
+    // "name [at] domain" text already in the page stays.
+    document.querySelectorAll("[data-email-user]").forEach(function (placeholder) {
+      var address = placeholder.dataset.emailUser + "@" + placeholder.dataset.emailDomain;
+      var link = document.createElement("a");
+      link.href = "mailto:" + address;
+      link.textContent = address;
+      placeholder.replaceWith(link);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · ResSwitch</title>
+  <meta name="description" content="Help with ResSwitch, the menu bar app for switching your Mac's display resolution.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <nav class="nav">
+        <a class="brand" href="../"><img src="../assets/favicon.png" alt="">ResSwitch</a>
+        <div class="links">
+          <a href="../support/">Support</a>
+          <a href="../privacy/">Privacy</a>
+        </div>
+      </nav>
+      <h1>Support</h1>
+      <p>Help with ResSwitch for Mac</p>
+    </div>
+  </header>
+
+  <main class="container prose">
+    <p>ResSwitch switches your Mac's display resolution between Default and More Space, or any resolution you choose, from the menu bar.</p>
+
+    <h2>Getting started</h2>
+    <ol>
+      <li>Open ResSwitch. Its monitor icon appears in the menu bar.</li>
+      <li>Click the icon and choose <strong>Default</strong> or <strong>More Space</strong>.</li>
+      <li>Choose <strong>Settings…</strong> from the menu, then <strong>Customise…</strong> next to a display to choose which of its resolutions appear in the menu and give them names.</li>
+    </ol>
+
+    <h2>Common questions</h2>
+
+    <h3>I can't see the menu bar icon.</h3>
+    <p>macOS may be hiding it. Check System Settings › Menu Bar and make sure ResSwitch is allowed. Opening ResSwitch again from Finder or Launchpad also shows its Settings window.</p>
+
+    <h3>The resolution I want isn't listed.</h3>
+    <p>Open Settings, click <strong>Customise…</strong> next to the display, and tick "Show low resolution modes" to see every size it supports.</p>
+
+    <h3>How do I go back to my usual resolution?</h3>
+    <p>Choose <strong>Default</strong> from the menu, or pick a resolution in System Settings › Displays.</p>
+
+    <h3>Can I switch with the keyboard?</h3>
+    <p>Yes. In Settings › General, click the button next to Toggle Resolution and press the keys you want, including ⌘ or ⌃. From any app, the shortcut moves the main display to the next resolution in the menu: Default and More Space, or whichever resolutions you checked in that display's tab in Settings.</p>
+
+    <h3>How do I undo my changes to a display's list?</h3>
+    <p>In that display's tab in Settings, click <strong>Reset</strong>. The menu goes back to Default and More Space, and any names are removed.</p>
+
+    <h3>How do I start ResSwitch automatically?</h3>
+    <p>Turn on <strong>Launch at Login</strong> in Settings › General.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <span data-email-user="resswitch" data-email-domain="selexin.co">resswitch [at] selexin.co</span></p>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Selexin Pty Ltd</span>
+      <nav>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    // Builds the email link in the browser, so the address never appears whole in the
+    // page's HTML, where spam bots look for it. Without JavaScript, the readable
+    // "name [at] domain" text already in the page stays.
+    document.querySelectorAll("[data-email-user]").forEach(function (placeholder) {
+      var address = placeholder.dataset.emailUser + "@" + placeholder.dataset.emailDomain;
+      var link = document.createElement("a");
+      link.href = "mailto:" + address;
+      link.textContent = address;
+      placeholder.replaceWith(link);
+    });
+  </script>
+</body>
+</html>
